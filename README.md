@@ -1,6 +1,6 @@
-[![Convex Component](https://www.convex.dev/components/badge/context-dot-dev/convex)](https://www.convex.dev/components/context-dot-dev/convex)
+# [![Context.dev Convex Component](https://raw.githubusercontent.com/context-dot-dev/convex-component/main/docs/assets/context-dev-convex.png)](https://www.context.dev/)
 
-# Context.dev Convex Component
+[![Convex Component](https://www.convex.dev/components/badge/context-dot-dev/convex)](https://www.convex.dev/components/context-dot-dev/convex)
 
 Call the [Context.dev](https://context.dev) API from your Convex actions. This component wraps the Context.dev REST API with typed helpers and isolated component actions—no data is stored in Convex.
 
