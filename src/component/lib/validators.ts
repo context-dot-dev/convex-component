@@ -34,9 +34,10 @@ const jsonValue6 = v.union(
 );
 
 export const jsonValue = jsonValue6;
-// Context.dev endpoints return JSON object envelopes. The validator is intentionally
-// recursive to a practical depth instead of accepting arbitrary Convex values.
-export const apiResponse = v.record(v.string(), jsonValue) as unknown as Validator<unknown>;
+// Context.dev endpoints return JSON object envelopes of unbounded depth: `metadata.jsonLd`
+// from Yoast, WooCommerce or All in One SEO pages nests 9 to 10 levels, so a fixed-depth
+// validator rejects valid 200 responses. `jsonValue` stays bounded for request arguments.
+export const apiResponse = v.record(v.string(), v.any()) as unknown as Validator<unknown>;
 
 const optionalStringArray = v.optional(v.array(v.string()));
 const optionalHeaders = v.optional(v.record(v.string(), v.string()));
